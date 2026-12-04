@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
   <title id="title">Sahil — Research and publications</title>
   <desc id="description">Director of Research at Qure AI. Medical vision-language models, representation learning, and radiology report generation. sahiliiserb.github.io.</desc>
-  <rect width="1200" height="630" fill="#faf9f6"/>
-  <rect width="12" height="630" fill="#24574b"/>
+  <rect width="1200" height="630" fill="#f7f4ee"/>
+  <rect width="12" height="630" fill="#9e482f"/>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="76" y="78" fill="#24574b" font-size="22" font-weight="600" letter-spacing="3">RESEARCH &amp; PUBLICATIONS</text>
-    <text x="72" y="201" fill="#232c2b" font-family="Georgia, 'Times New Roman', serif" font-size="110">Sahil<tspan fill="#24574b">.</tspan></text>
-    <text x="76" y="258" fill="#44504d" font-size="30">Director of Research · Qure AI</text>
-    <line x1="76" y1="305" x2="1124" y2="305" stroke="#d8ddd7" stroke-width="2"/>
-    <text x="76" y="363" fill="#232c2b" font-size="30">Medical vision-language models</text>
-    <text x="76" y="411" fill="#232c2b" font-size="30">Representation learning</text>
-    <text x="76" y="459" fill="#232c2b" font-size="30">Radiology report generation</text>
-    <line x1="76" y1="510" x2="1124" y2="510" stroke="#d8ddd7" stroke-width="2"/>
-    <text x="76" y="564" fill="#24574b" font-size="27">sahiliiserb.github.io</text>
-    <text x="1124" y="564" fill="#5d6866" font-size="23" text-anchor="end">IISER Bhopal alumnus</text>
+    <text x="76" y="78" fill="#9e482f" font-size="22" font-weight="600" letter-spacing="3">RESEARCH &amp; PUBLICATIONS</text>
+    <text x="72" y="201" fill="#24231f" font-family="Georgia, 'Times New Roman', serif" font-size="110">Sahil<tspan fill="#9e482f">.</tspan></text>
+    <text x="76" y="258" fill="#57534d" font-size="30">Director of Research · Qure AI</text>
+    <line x1="76" y1="305" x2="1124" y2="305" stroke="#ddd6cb" stroke-width="2"/>
+    <text x="76" y="363" fill="#24231f" font-size="30">Medical vision-language models</text>
+    <text x="76" y="411" fill="#24231f" font-size="30">Representation learning</text>
+    <text x="76" y="459" fill="#24231f" font-size="30">Radiology report generation</text>
+    <line x1="76" y1="510" x2="1124" y2="510" stroke="#ddd6cb" stroke-width="2"/>
+    <text x="76" y="564" fill="#9e482f" font-size="27">sahiliiserb.github.io</text>
+    <text x="1124" y="564" fill="#68645e" font-size="23" text-anchor="end">IISER Bhopal alumnus</text>
   </g>
 </svg>
