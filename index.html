@@ -37,7 +37,7 @@
   }
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23222222'/%3E%3Ctext x='11' y='29' font-size='28' fill='white'%3ES%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=academic-20261013">
+  <link rel="stylesheet" href="style.css?v=academic-20261205">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -60,7 +60,7 @@
         <h1 id="name-heading">Sahil<span class="name-period" aria-hidden="true">.</span></h1>
         <p class="position">Director of Research <span class="position-divider" aria-hidden="true">/</span> <span>Qure AI</span></p>
         <div class="introduction">
-          <p>My research focuses on representation learning and vision-language models for medical imaging. I study how radiological images, reports, and structured clinical annotations can be used together to train models for image interpretation. My recent work investigates autoregressive pretraining for recognizing rare findings in chest X-rays, and report embeddings that preserve clinical distinctions such as location, laterality, severity, and certainty. I evaluate these methods through classification, report retrieval, and analysis of model uncertainty.</p>
+          <p>My research focuses on representation learning and vision-language models for medical imaging. I study how radiological images, reports, and structured clinical annotations can be used together to train models for image interpretation. My recent work spans autoregressive pretraining for rare-finding recognition, clinically structured report embeddings, and radiology report generation with explicit finding-level decisions. I evaluate these methods through classification, report retrieval, report agreement, and analysis of model uncertainty.</p>
           <p>As Director of Research at Qure AI, I work across model training, post-training, clinical validation, and deployment for CT and X-ray interpretation. My broader research interests include reinforcement learning, robust representation learning, and uncertainty estimation.</p>
         </div>
         <ul class="profile-links" aria-label="Profile and contact links">
@@ -81,13 +81,43 @@
       <p class="alumni-note">Alumnus of the Indian Institute of Science Education and Research Bhopal (IISERB).</p>
     </section>
     <div class="work-index" aria-label="Latest paper shortcuts">
-      <p class="eyebrow">Latest preprints<span>September 2026</span></p>
+      <p class="eyebrow">Latest reports &amp; preprints<span>September–December 2026</span></p>
+      <a href="#qure-vl"><span class="work-index-name">Qure-VL <span aria-hidden="true">↗</span></span><span>Radiology reporting with finding-level decision control</span></a>
       <a href="#qureradembed"><span class="work-index-name">QureRadEmbed <span aria-hidden="true">↗</span></span><span>Clinically structured report embeddings</span></a>
       <a href="#medar"><span class="work-index-name">Med-AR <span aria-hidden="true">↗</span></span><span>Autoregressive medical vision-language pretraining</span></a>
     </div>
     <section id="recent-work" aria-labelledby="recent-work-heading">
-      <div class="section-heading"><div><p class="eyebrow">Selected research</p><h2 id="recent-work-heading">Recent work</h2></div><span class="section-aside">Preprints · 2026</span></div>
-      <p class="section-intro">Two complementary directions: learning visual representations for rare-finding recognition, and learning report representations that preserve clinical distinctions.</p>
+      <div class="section-heading"><div><p class="eyebrow">Selected research</p><h2 id="recent-work-heading">Recent work</h2></div><span class="section-aside">Reports &amp; preprints · 2026</span></div>
+      <p class="section-intro">My recent work connects rare-finding recognition, clinically structured report representations, and automated radiology reporting with explicit control over finding decisions.</p>
+
+      <article class="paper" id="qure-vl" aria-labelledby="qure-vl-heading">
+        <div class="paper-meta"><span class="paper-topic">Radiology report generation · Technical report</span><p class="paper-date">3 Dec 2026 · arXiv:2612.04873</p></div>
+        <h3 id="qure-vl-heading"><a href="https://arxiv.org/abs/2612.04873">Qure-VL: Long-Tail Automated Radiology Report Generation</a></h3>
+        <p class="authors"><strong>Sahil Sahil</strong>, Janhavi Prabhu, Manoj Tadepalli.</p>
+        <div class="paper-links"><a href="https://arxiv.org/abs/2612.04873">arXiv</a><a href="https://arxiv.org/pdf/2612.04873">PDF</a><a href="https://arxiv.org/html/2612.04873v1">Full text</a></div>
+        <p>We present Qure-VL, a 2.73B-parameter chest X-ray vision-language model built on Qwen3.5-2B. It combines report generation across more than 100 finding concepts with a fused 132-label ML-Decoder head for per-finding thresholds and calibration. A three-stage curriculum starts with 10.62 million training conversations spanning full-ontology classification, RadThought reasoning, anatomical knowledge graphs, spatial grounding, and report synthesis. The model exposes both structured finding decisions and generated reports, allowing their behaviour to be evaluated separately.</p>
+        <div class="paper-evidence">
+          <figure>
+            <a class="figure-link" href="assets/qure-vl-architecture.png" target="_blank" rel="noopener"><img src="assets/qure-vl-architecture.png" width="2048" height="1642" alt="Qure-VL architecture: shared Qwen3.5 visual features feed a language decoder and a fused 132-label ML-Decoder head; thresholded predictions can provide optional report context. Open full-size figure." loading="lazy"></a>
+            <figcaption>Shared backbone and finding-score interface. <a href="https://arxiv.org/html/2612.04873v1#S3.F2">Sahil et al., Fig. 2</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Select figure to enlarge.</figcaption>
+          </figure>
+          <div class="results">
+            <div class="table-scroll" role="region" tabindex="0" aria-label="Qure-VL benchmark results">
+              <table>
+                <caption>Retrospective evaluation<span>31,000 films · internal cohort enriched for rare findings</span></caption>
+                <thead><tr><th scope="col">Endpoint</th><th scope="col">Score</th><th scope="col">95% CI</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Report CheXbert micro-F1</th><td><strong>0.539</strong></td><td>0.536–0.543</td></tr>
+                  <tr><th scope="row">Head macro AUROC · 32 findings</th><td><strong>0.887</strong></td><td>0.885–0.888</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="evidence-note">Report scores use classification followed by Findings, Impression, and Recommendations; a report was returned for every film. Sources: <a href="https://arxiv.org/html/2612.04873v1#S5.T5">Table 5</a> and <a href="https://arxiv.org/html/2612.04873v1#S5.T7">Table 7</a>.</p>
+            <p class="evidence-note"><strong>Ablation.</strong> Head-derived context added no detectable report-agreement gain once an explicit classification turn was present (<a href="https://arxiv.org/html/2612.04873v1#S5.T8">Table 8</a>).</p>
+            <p class="limitation"><strong>Scope.</strong> Automated, retrospective results on an enriched internal cohort. External validation and clinical reader studies remain necessary; comparison systems used different inference protocols.</p>
+          </div>
+        </div>
+      </article>
 
       <article class="paper" id="qureradembed" aria-labelledby="qureradembed-heading">
         <div class="paper-meta"><span class="paper-topic">Report representation learning</span><p class="paper-date">27 Sep 2026 · arXiv:2609.33075</p></div>
@@ -196,7 +226,7 @@
   </main>
   <footer id="contact">
     <div class="footer-main"><div><p class="eyebrow">Contact</p><h2>Get in touch</h2><p>For research correspondence and collaboration.</p></div><a class="contact-email" href="mailto:sahiliiserb@gmail.com">sahiliiserb@gmail.com <span aria-hidden="true">↗</span></a></div>
-    <div class="footer-bottom"><span>Sahil · Director of Research, Qure AI</span><span>Updated October 2026 <span aria-hidden="true">·</span> <a href="#about">Back to top ↑</a></span></div>
+    <div class="footer-bottom"><span>Sahil · Director of Research, Qure AI</span><span>Updated December 2026 <span aria-hidden="true">·</span> <a href="#about">Back to top ↑</a></span></div>
   </footer>
 </body>
 </html>

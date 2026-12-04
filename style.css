@@ -63,9 +63,9 @@ main, footer { max-width: 1248px; margin: 0 auto; padding: 0 48px; }
 .aside-contact { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; text-decoration: none; }
 .aside-contact:hover { text-decoration: underline; }
 .alumni-note { grid-column: 1 / -1; color: var(--muted); font-size: 12px; margin: 27px 0 0; }
-.work-index { display: grid; grid-template-columns: 190px 1fr 1fr; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 24px 0; gap: 30px; }
-.work-index > .eyebrow { margin: 2px 0 0; font-size: 10px; }
-.work-index > .eyebrow span { display: block; margin-top: 6px; color: var(--muted); font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 12px; }
+.work-index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 24px 0; gap: 18px 30px; }
+.work-index > .eyebrow { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin: 2px 0 0; font-size: 10px; }
+.work-index > .eyebrow span { display: block; color: var(--muted); font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 12px; }
 .work-index > a { display: flex; flex-direction: column; border-left: 1px solid var(--rule); padding-left: 28px; text-decoration: none; }
 .work-index-name { display: flex; justify-content: space-between; gap: 16px; font-weight: 600; font-size: 15px; }
 .work-index-name > span { font-weight: 400; }
@@ -168,7 +168,7 @@ footer { padding-top: 75px; }
   .profile-links { gap: 6px 16px; }
   .profile-links a { font-size: 12px; }
   .profile-aside { padding: 21px 19px; }
-  .work-index { grid-template-columns: 135px 1fr 1fr; gap: 17px; }
+  .work-index { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
   .work-index > a { padding-left: 18px; }
   .paper-evidence { grid-template-columns: 1fr; gap: 26px; }
   figure { width: 100%; }
