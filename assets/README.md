@@ -12,3 +12,7 @@ Qure-VL: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (https://c
 - `qure-vl-architecture.png`: Figure 2, Sahil Sahil, Janhavi Prabhu, Manoj Tadepalli. Qure-VL: Long-Tail Automated Radiology Report Generation (2026), arXiv:2612.04873v1. Original: https://arxiv.org/html/2612.04873v1/architecture.png
 
 Benchmark excerpts are transcribed from Qure-VL Tables 5 and 6, QureRadEmbed Table 2, and Med-AR Tables 3 and 5. The website links directly to the tables and states the metrics and evaluation protocols.
+
+## Website sharing preview
+
+`research-preview.svg` is the editable source for the original website title card. `research-preview.png` is its 1200 × 630 export for Open Graph previews and LinkedIn's Featured website thumbnail. It uses the website's colors and publicly listed research information.
