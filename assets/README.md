@@ -16,3 +16,7 @@ Benchmark excerpts are transcribed from Qure-VL Tables 5 and 6, QureRadEmbed Tab
 ## Website sharing preview
 
 `research-preview.svg` is the editable source for the original website title card. `research-preview.jpg` is its 1200 × 630 export for Open Graph previews and LinkedIn's Featured website thumbnail. It uses the website's colors and publicly listed research information.
+
+## Profile portrait
+
+`sahil-portrait.png` is the photograph supplied by Sahil for his website and LinkedIn profile. The original pixels are preserved; the website frames it with CSS.

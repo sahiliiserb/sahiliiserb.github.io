@@ -1497,3 +1497,73 @@ footer {
 .publications .paper-title:hover {
   color:var(--accent);
 }
+
+/* Profile portrait and the research overview beneath the introduction. */
+.hero-portrait {
+  align-self: center;
+  margin: 0;
+  max-width: 440px;
+  width: 100%;
+  justify-self: end;
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: none;
+  object-fit: cover;
+  object-position: 52% 35%;
+  border-radius: 12px;
+  border: 1px solid #d9cbbb;
+  box-shadow: 12px 14px 0 -1px #e8dccb;
+}
+.hero-portrait figcaption {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 25px 0 0;
+  font-size: .8125rem;
+  color: var(--ink);
+}
+.hero-portrait figcaption span { color: var(--muted); }
+.research-map--wide {
+  margin: 38px 0 0;
+  padding: 28px 30px 23px;
+  max-width: none;
+  box-shadow: none;
+}
+.research-map--wide .map-title { font-size: 28px; margin-bottom: 25px; }
+.research-map--wide .map-entries {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 34px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.research-map--wide .map-entry,
+.research-map--wide .map-entry:last-child {
+  border: 0;
+  border-top: 1px solid #cbb69c;
+  padding: 15px 0 0;
+  margin: 0;
+}
+.research-map--wide .map-entry::before { left: 0; top: -5px; }
+.research-map--wide .map-footnote { margin-top: 23px; }
+@media (max-width: 820px) {
+  .hero-portrait { max-width: 440px; justify-self: center; }
+}
+@media (max-width: 600px) {
+  .hero-portrait { max-width: 340px; }
+  .hero-portrait img { box-shadow: 7px 8px 0 -1px #e8dccb; }
+  .hero-portrait figcaption { font-size: .75rem; margin-top: 20px; }
+  .research-map--wide { margin-top: 30px; padding: 24px; }
+  .research-map--wide .map-title { font-size: 27px; }
+  .research-map--wide .map-entries { grid-template-columns: 1fr; gap: 23px; }
+}
+@media print {
+  .hero-portrait { max-width: 230px; justify-self: start; }
+  .hero-portrait img { box-shadow: none; }
+}
