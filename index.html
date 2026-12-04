@@ -102,19 +102,34 @@
             <figcaption>Shared backbone and finding-score interface. <a href="https://arxiv.org/html/2612.04873v1#S3.F2">Sahil et al., Fig. 2</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Select figure to enlarge.</figcaption>
           </figure>
           <div class="results">
-            <div class="table-scroll" role="region" tabindex="0" aria-label="Qure-VL benchmark results">
+            <div class="table-scroll" role="region" tabindex="0" aria-label="Qure-VL comparison with open-source and closed-source models">
               <table>
-                <caption>Retrospective evaluation<span>31,000 films · internal cohort enriched for rare findings</span></caption>
-                <thead><tr><th scope="col">Endpoint</th><th scope="col">Score</th><th scope="col">95% CI</th></tr></thead>
+                <caption>Open-source and closed-source model evaluation<span>CheXbert report agreement · higher is better</span></caption>
+                <thead><tr><th scope="col">Model</th><th scope="col">Micro-F1</th><th scope="col">Macro-F1</th><th scope="col">Top-5 micro-F1</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Report CheXbert micro-F1</th><td><strong>0.539</strong></td><td>0.536–0.543</td></tr>
-                  <tr><th scope="row">Head macro AUROC · 32 findings</th><td><strong>0.887</strong></td><td>0.885–0.888</td></tr>
+                  <tr class="metric-row"><th colspan="4" scope="rowgroup">Qure-VL · our model</th></tr>
+                  <tr><th scope="row">Classification → FIR</th><td><strong>0.539</strong></td><td><strong>0.439</strong></td><td><strong>0.572</strong></td></tr>
+                </tbody>
+                <tbody>
+                  <tr class="metric-row"><th colspan="4" scope="rowgroup">Open-source medical models</th></tr>
+                  <tr><th scope="row">UniRG-CXR</th><td>0.462</td><td>0.354</td><td>0.491</td></tr>
+                  <tr><th scope="row">CheXOne</th><td>0.458</td><td>0.286</td><td>0.449</td></tr>
+                  <tr><th scope="row">MedGemma-4B</th><td>0.373</td><td>0.279</td><td>0.409</td></tr>
+                  <tr><th scope="row">MedGemma-1.5-4B</th><td>0.350</td><td>0.268</td><td>0.444</td></tr>
+                  <tr><th scope="row">MedGemma-27B</th><td>0.351</td><td>0.279</td><td>0.388</td></tr>
+                </tbody>
+                <tbody>
+                  <tr class="metric-row"><th colspan="4" scope="rowgroup">Closed-source models</th></tr>
+                  <tr><th scope="row">GPT-6 Astra</th><td>0.529</td><td>0.427</td><td>0.563</td></tr>
+                  <tr><th scope="row">Gemini 3.1 Pro</th><td>0.411</td><td>0.302</td><td>0.442</td></tr>
+                  <tr><th scope="row">Claude Opus 5.5</th><td>0.411</td><td>0.285</td><td>0.409</td></tr>
+                  <tr><th scope="row">DeepSeek v4.1 Flash</th><td>0.329</td><td>0.214</td><td>0.300</td></tr>
                 </tbody>
               </table>
             </div>
-            <p class="evidence-note">Report scores use classification followed by Findings, Impression, and Recommendations; a report was returned for every film. Sources: <a href="https://arxiv.org/html/2612.04873v1#S5.T5">Table 5</a> and <a href="https://arxiv.org/html/2612.04873v1#S5.T7">Table 7</a>.</p>
-            <p class="evidence-note"><strong>Ablation.</strong> Head-derived context added no detectable report-agreement gain once an explicit classification turn was present (<a href="https://arxiv.org/html/2612.04873v1#S5.T8">Table 8</a>).</p>
-            <p class="limitation"><strong>Scope.</strong> Automated, retrospective results on an enriched internal cohort. External validation and clinical reader studies remain necessary; comparison systems used different inference protocols.</p>
+            <p class="evidence-note">Sources: <a href="https://arxiv.org/html/2612.04873v1#S5.T5">Table 5: open-source models</a> and <a href="https://arxiv.org/html/2612.04873v1#S5.T6">Table 6: closed-source models</a>. FIR: Findings, Impression, and Recommendations. Top-5 covers cardiomegaly, edema, consolidation, atelectasis, and pleural effusion.</p>
+            <p class="evidence-note">Qure-VL micro-F1: <strong>0.539</strong> (95% CI 0.536–0.543). Paired gain over GPT-6 Astra: <strong>+0.011</strong> (95% CI +0.007–+0.014).</p>
+            <p class="evidence-note">Scored reports: Qure-VL, 31,000; each open-source model, 30,607; closed-source models, 31,000 except DeepSeek (30,998). All use the same reference reports and CheXbert scoring, with model-specific prompting, preprocessing, and decoding protocols.</p>
           </div>
         </div>
       </article>
