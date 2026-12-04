@@ -15,4 +15,4 @@ Benchmark excerpts are transcribed from Qure-VL Tables 5 and 6, QureRadEmbed Tab
 
 ## Website sharing preview
 
-`research-preview.svg` is the editable source for the original website title card. `research-preview.png` is its 1200 × 630 export for Open Graph previews and LinkedIn's Featured website thumbnail. It uses the website's colors and publicly listed research information.
+`research-preview.svg` is the editable source for the original website title card. `research-preview.jpg` is its 1200 × 630 export for Open Graph previews and LinkedIn's Featured website thumbnail. It uses the website's colors and publicly listed research information.
